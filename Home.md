@@ -4,3 +4,4 @@ Welcome to the Sysbot.NET wiki!
 2. Fast egg hatch
 3. Partner Mark
 4. Encounter (Bloodmoon Ursaluna)
+5. Encounter (Pecharunt)
