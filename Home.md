@@ -1,6 +1,6 @@
 Welcome to the Sysbot.NET wiki!
 
-1. Encounters (Ruinous, Loyal Three and Gimmighoul)
+1. Encounters (Ruinous, Loyal Three, Gimmighoul and static Paradox' in Area Zero)
 2. Fast egg hatch
 3. Partner Mark
 4. Encounter (Bloodmoon Ursaluna)
