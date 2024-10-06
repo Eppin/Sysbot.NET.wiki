@@ -3,10 +3,11 @@ Welcome to the Sysbot.NET wiki!
 Scarlet/Violet:
 
 1. Encounters (Ruinous, Loyal Three, Gimmighoul and static/new Paradox' in Area Zero)
-2. Fast egg hatch and unlimited egg mode
+2. Fast egg hatch
 3. Partner Mark
 4. Encounter (Bloodmoon Ursaluna)
 5. Encounter (Pecharunt)
+6. Unlimited egg mode
 
 Sword/Shield:
 
