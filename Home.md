@@ -11,5 +11,9 @@ Scarlet/Violet:
 
 Sword/Shield:
 
-6. Encounter Calyrex and Spectrier/Glastrier
-7. Unlimited egg mode
+7. Encounter Calyrex and Spectrier/Glastrier
+8. Unlimited egg mode
+
+Brilliant Diamond/Shining Pearl
+
+9. Eggs (including Unlimited egg mode)
