@@ -13,7 +13,8 @@ Sword/Shield:
 
 7. Encounter Calyrex and Spectrier/Glastrier
 8. Unlimited egg mode
+9. (beta) Den/raid
 
 Brilliant Diamond/Shining Pearl
 
-9. Eggs (including Unlimited egg mode)
+10. Eggs (including Unlimited egg mode)
